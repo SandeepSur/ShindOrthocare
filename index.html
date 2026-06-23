@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shinde Orthocare | Premium Orthopaedic Care in Indore</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body>
+    <!-- Top Contact Bar -->
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <div class="top-bar-left">
+          <span class="location"><i class="ph ph-map-pin"></i> Indore, India</span>
+          <a href="tel:+919893290369" class="phone"><i class="ph ph-phone"></i> +91 98932 90369</a>
+        </div>
+        <div class="top-bar-right">
+          <a href="#appointment" class="book-consult">Book Consultation <i class="ph ph-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="header">
+      <div class="container header-inner">
+        <a href="#" class="logo">
+          <img src="/shinde%20logo.jpg" alt="Shinde Orthocare" class="header-logo">
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+          <i class="ph ph-list"></i>
+        </button>
+
+        <nav class="main-nav">
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about-doctor">About Doctor</a></li>
+            <li><a href="#treatments">Treatments</a></li>
+            <li><a href="#patient-stories">Patient Stories</a></li>
+            <li><a href="#blogs">Blogs</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+          <div class="nav-cta">
+            <a href="#appointment" class="btn btn-primary">Book Appointment</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="app">
+      
+      <!-- Hero Section -->
+      <section id="home" class="hero fade-up">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <h1 class="fade-up delay-100">Move Better.<br>Live Without Pain.</h1>
+            <p class="subheadline fade-up delay-200">Advanced Orthopaedic Care for Stronger Joints, Bones and Mobility.</p>
+            
+            <div class="hero-stats fade-up delay-300">
+              <div class="stat-card">
+                <div class="stat-icon"><i class="ph-fill ph-clock"></i></div>
+                <div class="stat-info">
+                  <strong>10+</strong>
+                  <span>Years of Experience</span>
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-icon"><i class="ph-fill ph-users"></i></div>
+                <div class="stat-info">
+                  <strong>5,000+</strong>
+                  <span>Happy Patients</span>
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-icon"><i class="ph-fill ph-first-aid"></i></div>
+                <div class="stat-info">
+                  <strong>1,500+</strong>
+                  <span>Successful Treatments</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="hero-booking-card fade-up delay-400">
+            <form class="hero-booking-form" onsubmit="event.preventDefault(); window.location.href='#appointment';">
+              <div class="form-group">
+                <label>Department</label>
+                <select>
+                  <option>Department</option>
+                  <option>Orthopaedics</option>
+                  <option>Joint Replacement</option>
+                  <option>Sports Injury</option>
+                  <option>Spine Surgery</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Doctor</label>
+                <select>
+                  <option>Doctor</option>
+                  <option>Dr. Kaustubh B. Shinde</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Date</label>
+                <input type="date">
+              </div>
+              <button type="submit" class="btn btn-primary">Book Now</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust Features Strip -->
+      <section class="trust-features-strip">
+        <div class="container trust-features-inner">
+          <div class="trust-feature-item fade-up delay-100">
+            <div class="trust-icon"><i class="ph ph-user-focus"></i></div>
+            <div class="trust-text">
+              <strong>Specialist Insight</strong>
+              <span>Precision Healing Through Specialist Guidance.</span>
+            </div>
+          </div>
+          <div class="trust-feature-item fade-up delay-200">
+            <div class="trust-icon"><i class="ph ph-monitor-heart"></i></div>
+            <div class="trust-text">
+              <strong>Tailored Treatment</strong>
+              <span>Personalized Support Crafted To Fit Your Recovery Plan.</span>
+            </div>
+          </div>
+          <div class="trust-feature-item fade-up delay-300">
+            <div class="trust-icon"><i class="ph ph-test-tube"></i></div>
+            <div class="trust-text">
+              <strong>Advanced Methods</strong>
+              <span>Modern Tools Meet Proven Healing Methods.</span>
+            </div>
+          </div>
+          <div class="trust-feature-item fade-up delay-400">
+            <div class="trust-icon"><i class="ph ph-users"></i></div>
+            <div class="trust-text">
+              <strong>Accountable Care</strong>
+              <span>Trust, Transparency, Results Shape Your Recovery.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Doctor Section -->
+      <section id="about-doctor" class="section about-section">
+        <div class="container about-inner">
+          <div class="about-image fade-up">
+            <div class="image-wrapper">
+              <img src="/Dr.Kaustubh.jpg" alt="Dr. Kaustubh B. Shinde" onerror="this.src='https://placehold.co/500x600/E2E8F0/1E293B?text=Dr.+Kaustubh+B.+Shinde'">
+            </div>
+            <div class="experience-badge fade-up delay-200">
+              <span class="number">10+</span>
+              <span class="text">Years<br>Experience</span>
+            </div>
+          </div>
+          <div class="about-content fade-up delay-100">
+            <div class="subtitle-wrap" style="justify-content: flex-start; margin-bottom: 16px;">
+              <span class="line-dot"></span> <span class="subtitle">ABOUT THE DOCTOR</span>
+            </div>
+            <h2 class="section-heading">Meet Dr. Kaustubh B. Shinde</h2>
+            <p class="lead-text">Dedicated to providing advanced orthopaedic care with a patient-first approach.</p>
+            <p>Dr. Kaustubh B. Shinde is a highly skilled orthopaedic surgeon specializing in joint replacement, complex trauma, and sports injuries. With comprehensive training from prestigious institutions like T.N. Medical College and B.Y.L. Nair Charitable Hospital, Mumbai, he brings advanced surgical expertise to Indore.</p>
+            <p>He has further honed his skills through a Zimmer Fellowship in Adult Joint Reconstruction and Joint Replacement, ensuring his patients receive world-class, pain-free movement solutions.</p>
+            <div class="about-actions">
+              <a href="#" class="btn btn-secondary">Know More About Dr. Shinde <i class="ph ph-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Treatments Section -->
+      <section id="treatments" class="section treatments-section bg-soft">
+        <div class="container">
+          <div class="section-header text-center fade-up">
+            <div class="subtitle-wrap">
+              <span class="line-dot"></span> <span class="subtitle">TREATMENTS</span>
+            </div>
+            <h2 class="section-heading">Comprehensive Orthopaedic Care</h2>
+            <p class="section-subheading delay-100">Advanced treatments tailored to restore your mobility and improve your quality of life.</p>
+          </div>
+          
+          <div class="treatments-grid">
+            <!-- Treatment 1 -->
+            <div class="treatment-card fade-up">
+              <div class="treatment-icon"><i class="ph-fill ph-bone"></i></div>
+              <h3>Complicated Fracture & Trauma</h3>
+              <p>Expert management of complex fractures ensuring optimal healing and mobility.</p>
+              <a href="#" class="arrow-cta"><i class="ph ph-arrow-right"></i></a>
+            </div>
+            
+            <!-- Treatment 2 -->
+            <div class="treatment-card fade-up delay-100">
+              <div class="treatment-icon"><i class="ph-fill ph-activity"></i></div>
+              <h3>Spinal Disc Surgery</h3>
+              <p>Advanced surgical and non-surgical solutions for spinal disc disorders.</p>
+              <a href="/spinal-disc-surgery.html" class="arrow-cta"><i class="ph ph-arrow-right"></i></a>
+            </div>
+            
+            <!-- Treatment 3 -->
+            <div class="treatment-card fade-up delay-200">
+              <div class="treatment-icon"><i class="ph-fill ph-baby"></i></div>
+              <h3>Pediatric Orthopaedics</h3>
+              <p>Specialized care for bone and joint conditions in growing children.</p>
+              <a href="#" class="arrow-cta"><i class="ph ph-arrow-right"></i></a>
+            </div>
+            
+            <!-- Treatment 4 -->
+            <div class="treatment-card fade-up delay-300">
+              <div class="treatment-icon scale-in delay-400"><i class="ph-fill ph-person-simple-run"></i></div>
+              <h3>Sports Injury</h3>
+              <p>Rapid recovery protocols for athletes and active individuals.</p>
+              <a href="#" class="arrow-cta"><i class="ph ph-arrow-right"></i></a>
+            </div>
+            
+            <!-- Treatment 5 -->
+            <div class="treatment-card fade-up delay-400">
+              <div class="treatment-icon scale-in delay-500"><i class="ph-fill ph-user-focus"></i></div>
+              <h3>Deformity Correction</h3>
+              <p>Surgical correction of limb and joint deformities for better function.</p>
+              <a href="#" class="arrow-cta"><i class="ph ph-arrow-right"></i></a>
+            </div>
+            
+            <!-- Treatment 6 -->
+            <div class="treatment-card fade-up delay-500">
+              <div class="treatment-icon scale-in delay-600"><i class="ph-fill ph-scissors"></i></div>
+              <h3>Arthroscopy</h3>
+              <p>Minimally invasive keyhole surgery for joint problems and quick recovery.</p>
+              <a href="#" class="arrow-cta"><i class="ph ph-arrow-right"></i></a>
+            </div>
+            
+            <!-- Treatment 7 -->
+            <div class="treatment-card fade-up delay-100">
+              <div class="treatment-icon scale-in delay-200"><i class="ph-fill ph-wheelchair"></i></div>
+              <h3>Arthritis</h3>
+              <p>Comprehensive management plans for osteoarthritis and rheumatoid arthritis.</p>
+              <a href="#" class="arrow-cta"><i class="ph ph-arrow-right"></i></a>
+            </div>
+            
+            <!-- Treatment 8 -->
+            <div class="treatment-card fade-up delay-200">
+              <div class="treatment-icon scale-in delay-300"><i class="ph-fill ph-bandaids"></i></div>
+              <h3>Pain Management</h3>
+              <p>Targeted therapies to relieve chronic joint and musculoskeletal pain.</p>
+              <a href="#" class="arrow-cta"><i class="ph ph-arrow-right"></i></a>
+            </div>
+            
+            <!-- Treatment 9 -->
+            <div class="treatment-card fade-up delay-300">
+              <div class="treatment-icon scale-in delay-400"><i class="ph-fill ph-first-aid"></i></div>
+              <h3>Joint Replacement</h3>
+              <p>Advanced hip, knee, and shoulder replacement procedures.</p>
+              <a href="#" class="arrow-cta"><i class="ph ph-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Holistic Approach Section -->
+      <section class="section holistic-approach">
+        <div class="container">
+          <div class="holistic-header text-center fade-up">
+            <div class="subtitle-wrap">
+              <span class="line-dot"></span> <span class="subtitle">TOTAL WELLNESS SUPPORT</span>
+            </div>
+            <h2>Holistic Approach<br>Addresses <span class="text-teal">Mind</span> And <span class="text-teal">Body.</span></h2>
+          </div>
+
+          <div class="holistic-grid">
+            <!-- Left Column -->
+            <div class="holistic-col left-col">
+              <div class="holistic-item fade-up delay-100">
+                <div class="stat-row">
+                  <div class="stat-icon"><i class="ph ph-syringe"></i></div>
+                  <div class="stat-number">20+</div>
+                </div>
+                <h3>Certified Experts</h3>
+                <p>Certified physiotherapists deliver personalized, evidence-based treatments.</p>
+              </div>
+              
+              <div class="holistic-item fade-up delay-200">
+                <div class="stat-row">
+                  <div class="stat-icon"><i class="ph ph-pill"></i></div>
+                  <div class="stat-number">87%</div>
+                </div>
+                <h3>High-End Technology</h3>
+                <p>We use advanced technology for faster, effective and precise physiotherapy.</p>
+              </div>
+            </div>
+
+            <!-- Center Column -->
+            <div class="holistic-col center-col fade-in delay-300">
+              <div class="center-graphic scale-in delay-400">
+                <div class="circle c1"></div>
+                <div class="circle c2"></div>
+                <div class="circle c3"></div>
+                <div class="center-icon">
+                  <i class="ph-fill ph-person-simple-run"></i>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="holistic-col right-col">
+              <div class="holistic-item right-aligned fade-up delay-100">
+                <div class="stat-row reverse">
+                  <div class="stat-number">98%</div>
+                  <div class="stat-icon"><i class="ph ph-bed"></i></div>
+                </div>
+                <h3>Individualized Care</h3>
+                <p>Individualized care delivers treatment tailored to each patient's unique needs.</p>
+              </div>
+              
+              <div class="holistic-item right-aligned fade-up delay-200">
+                <div class="stat-row reverse">
+                  <div class="stat-number">60+</div>
+                  <div class="stat-icon"><i class="ph ph-target"></i></div>
+                </div>
+                <h3>Therapy Accuracy</h3>
+                <p>Therapy accuracy ensures precise, effective, and targeted treatment.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Center -->
+          <div class="holistic-bottom text-center fade-up delay-400">
+            <div class="holistic-item center-aligned">
+              <div class="stat-row center-justify">
+                <div class="stat-icon"><i class="ph ph-person"></i></div>
+                <div class="stat-number">100%</div>
+              </div>
+              <h3>Patient Fulfillment</h3>
+              <p>Patient fulfillment reflects our commitment to personalized, outcome-driven care.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Why Choose Us Section -->
+      <section class="section why-choose-us">
+        <div class="container">
+          <div class="section-header text-center fade-up">
+            <div class="subtitle-wrap">
+              <span class="line-dot"></span> <span class="subtitle">WHY CHOOSE US</span>
+            </div>
+            <h2 class="section-heading">Why Patients Trust Shinde Orthocare</h2>
+            <p class="section-subheading delay-100">Our commitment to excellence, compassion, and personalized treatment.</p>
+          </div>
+          
+          <div class="benefits-grid">
+            <div class="benefit-block fade-up">
+              <div class="benefit-icon scale-in delay-200"><i class="ph-fill ph-user-circle"></i></div>
+              <h4 class="fade-up delay-100">Personalised Treatment Plans</h4>
+              <p class="fade-up delay-200">Every patient is unique. We tailor our approach to fit your specific lifestyle and recovery goals.</p>
+            </div>
+            <div class="benefit-block fade-up delay-100">
+              <div class="benefit-icon scale-in delay-300"><i class="ph-fill ph-knife"></i></div>
+              <h4 class="fade-up delay-200">Advanced Surgical Expertise</h4>
+              <p class="fade-up delay-300">Utilizing the latest minimally invasive techniques for precision and faster healing.</p>
+            </div>
+            <div class="benefit-block fade-up delay-200">
+              <div class="benefit-icon scale-in delay-400"><i class="ph-fill ph-heartbeat"></i></div>
+              <h4 class="fade-up delay-300">Comprehensive Recovery Support</h4>
+              <p class="fade-up delay-400">From pre-op consultation to post-op physical therapy, we are with you every step.</p>
+            </div>
+            <div class="benefit-block fade-up delay-300">
+              <div class="benefit-icon scale-in delay-500"><i class="ph-fill ph-hand-heart"></i></div>
+              <h4 class="fade-up delay-400">Ethical, Patient-First Care</h4>
+              <p class="fade-up delay-500">Transparent communication and treatment options driven entirely by patient well-being.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Joint Replacement Feature Section -->
+      <section class="section joint-feature bg-primary-dark text-white">
+        <div class="container joint-inner">
+          <div class="joint-content">
+            <h2 class="fade-up">Advanced Joint Replacement for a More Active Life</h2>
+            <p class="fade-up delay-100">Don't let chronic joint pain hold you back. Our specialized Zimmer Fellowship-backed techniques in hip, knee, and shoulder replacements offer rapid recovery and long-lasting results.</p>
+            <ul class="joint-list fade-up delay-200">
+              <li><i class="ph-fill ph-check-circle text-accent scale-in delay-300"></i> Minimally Invasive Knee Replacement</li>
+              <li><i class="ph-fill ph-check-circle text-accent scale-in delay-400"></i> Total Hip Arthroplasty</li>
+              <li><i class="ph-fill ph-check-circle text-accent scale-in delay-500"></i> Shoulder Joint Reconstruction</li>
+            </ul>
+            <a href="#" class="btn btn-primary mt-4 fade-up delay-300">Explore Joint Replacement Care</a>
+          </div>
+          <div class="joint-image fade-in delay-200">
+            <div class="image-wrapper joint-image-wrapper scale-in delay-300">
+              <!-- Placeholder for orthopaedic visual -->
+              <img src="https://placehold.co/600x600/1A422D/FFFFFF?text=Orthopaedic+Implant+Visual" alt="Joint Replacement Implant" class="implant-visual">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Patient Stories / Case Studies Section -->
+      <section id="patient-stories" class="section case-studies-section bg-soft">
+        <div class="container">
+          <div class="section-header text-center fade-up">
+            <div class="subtitle-wrap">
+              <span class="line-dot"></span> <span class="subtitle">CASE STUDIES</span>
+            </div>
+            <h2 class="section-heading">Real Recovery Stories</h2>
+            <p class="section-subheading delay-100">See how our patients reclaimed their mobility and quality of life.</p>
+          </div>
+          
+          <div class="stories-grid">
+            <!-- Story 1 -->
+            <div class="story-card fade-up delay-100">
+              <div class="story-image">
+                <img src="https://placehold.co/600x400/E2E8F0/1E293B?text=Patient+Story+1" alt="Patient Story 1">
+                <span class="procedure-tag">Knee Replacement</span>
+              </div>
+              <div class="story-content">
+                <h4>From severe pain to walking 5km daily</h4>
+                <p><strong>Challenge:</strong> Severe osteoarthritis in both knees, unable to walk without support.</p>
+                <p><strong>Treatment:</strong> Bilateral Total Knee Replacement.</p>
+                <a href="#" class="btn-link">Read Full Case Study <i class="ph ph-arrow-right"></i></a>
+              </div>
+            </div>
+            
+            <!-- Story 2 -->
+            <div class="story-card fade-up delay-200">
+              <div class="story-image">
+                <img src="https://placehold.co/600x400/E2E8F0/1E293B?text=Patient+Story+2" alt="Patient Story 2">
+                <span class="procedure-tag">Sports Injury</span>
+              </div>
+              <div class="story-content">
+                <h4>Return to professional athletics</h4>
+                <p><strong>Challenge:</strong> Complex ACL tear during a state-level tournament.</p>
+                <p><strong>Treatment:</strong> Arthroscopic ACL Reconstruction.</p>
+                <a href="#" class="btn-link">Read Full Case Study <i class="ph ph-arrow-right"></i></a>
+              </div>
+            </div>
+            
+            <!-- Story 3 -->
+            <div class="story-card fade-up delay-300">
+              <div class="story-image">
+                <img src="https://placehold.co/600x400/E2E8F0/1E293B?text=Patient+Story+3" alt="Patient Story 3">
+                <span class="procedure-tag">Spine Surgery</span>
+              </div>
+              <div class="story-content">
+                <h4>Relief from chronic sciatica</h4>
+                <p><strong>Challenge:</strong> Herniated disc causing unbearable leg pain for 2 years.</p>
+                <p><strong>Treatment:</strong> Microdiscectomy.</p>
+                <a href="#" class="btn-link">Read Full Case Study <i class="ph ph-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="text-center mt-4 fade-up delay-400">
+            <a href="#" class="btn btn-secondary">View All Case Studies</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="section testimonials-section">
+        <div class="container">
+          <div class="section-header text-center fade-up">
+            <div class="subtitle-wrap">
+              <span class="line-dot"></span> <span class="subtitle">TESTIMONIALS</span>
+            </div>
+            <h2 class="section-heading">What Our Patients Say</h2>
+            <div class="google-rating delay-100">
+               <span class="stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></span>
+               <span>5.0 Based On Google Reviews</span>
+            </div>
+          </div>
+          
+          <div class="testimonials-grid">
+            <div class="testimonial-card fade-up delay-100">
+              <div class="stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+              <p>"Dr. Kaustubh is phenomenal. He took the time to explain my knee issue in detail and the surgery was a complete success. I am pain-free after years!"</p>
+              <div class="patient-info">
+                <div class="patient-avatar">RS</div>
+                <div>
+                  <strong>Rahul S.</strong>
+                  <span>Knee Replacement</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card fade-up delay-200">
+              <div class="stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+              <p>"Very ethical and patient-first approach. Didn't rush into surgery for my back pain. His prescribed physiotherapy worked wonders."</p>
+              <div class="patient-info">
+                <div class="patient-avatar">AK</div>
+                <div>
+                  <strong>Anita K.</strong>
+                  <span>Spine Care</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card fade-up delay-300">
+              <div class="stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+              <p>"The best orthopaedic clinic in Indore. The staff is welcoming and Dr. Shinde's expertise in sports injuries helped me get back on the field."</p>
+              <div class="patient-info">
+                <div class="patient-avatar">VJ</div>
+                <div>
+                  <strong>Vikram J.</strong>
+                  <span>ACL Reconstruction</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Appointment Section -->
+      <section id="appointment" class="section appointment-section">
+        <div class="container appointment-inner">
+          <div class="appointment-content fade-up">
+            <div class="subtitle-wrap" style="justify-content: flex-start; margin-bottom: 16px;">
+              <span class="line-dot"></span> <span class="subtitle">APPOINTMENT</span>
+            </div>
+            <h2 class="section-heading">Book Your Consultation</h2>
+            <p class="section-subheading delay-100">Take the first step towards pain-free movement. Fill out the form or contact us directly.</p>
+            
+            <div class="contact-options">
+              <div class="contact-option fade-up delay-200">
+                <div class="icon-box scale-in delay-300"><i class="ph-fill ph-phone-call"></i></div>
+                <div>
+                  <strong>Call Us Directly</strong>
+                  <a href="tel:+919893290369">+91 98932 90369</a>
+                </div>
+              </div>
+              <div class="contact-option fade-up delay-300">
+                <div class="icon-box whatsapp scale-in delay-400"><i class="ph-fill ph-whatsapp-logo"></i></div>
+                <div>
+                  <strong>WhatsApp Us</strong>
+                  <a href="https://wa.me/919893290369" target="_blank">Chat with our team</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="appointment-form-wrapper fade-up delay-400">
+            <form class="appointment-form" onsubmit="event.preventDefault(); alert('Appointment requested successfully!');">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX" required>
+              </div>
+              <div class="form-group">
+                <label for="treatment">Treatment Required</label>
+                <select id="treatment">
+                  <option value="">Select Treatment (Optional)</option>
+                  <option value="joint-replacement">Joint Replacement</option>
+                  <option value="sports-injury">Sports Injury</option>
+                  <option value="spine-surgery">Spine Surgery</option>
+                  <option value="fracture">Fracture & Trauma</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date">
+              </div>
+              <div class="form-group full-width">
+                <label for="message">Message</label>
+                <textarea id="message" rows="3" placeholder="Briefly describe your problem..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary full-width">Request an Appointment</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blogs Section -->
+      <section id="blogs" class="section blogs-section bg-soft">
+        <div class="container">
+          <div class="section-header text-center fade-up">
+            <div class="subtitle-wrap">
+              <span class="line-dot"></span> <span class="subtitle">LATEST INSIGHTS</span>
+            </div>
+            <h2 class="section-heading">Orthopaedic Advice & Recovery Guides</h2>
+            <p class="section-subheading delay-100">Latest insights from Dr. Kaustubh B. Shinde on joint health, injury prevention, and treatments.</p>
+          </div>
+          
+          <div class="blogs-grid">
+            <article class="blog-card fade-up delay-100">
+              <img src="https://placehold.co/600x400/E2E8F0/1E293B?text=Blog+1" alt="Blog Post 1">
+              <div class="blog-content">
+                <span class="blog-date">March 15, 2024</span>
+                <h3>5 Ways to Prevent Knee Pain During Workouts</h3>
+                <p>Learn how to protect your joints while staying active and achieving your fitness goals without risking injury.</p>
+                <a href="#" class="read-more">Read More <i class="ph ph-arrow-right"></i></a>
+              </div>
+            </article>
+            <article class="blog-card fade-up delay-200">
+              <img src="https://placehold.co/600x400/E2E8F0/1E293B?text=Blog+2" alt="Blog Post 2">
+              <div class="blog-content">
+                <span class="blog-date">April 02, 2024</span>
+                <h3>Understanding Minimally Invasive Joint Replacement</h3>
+                <p>A comprehensive guide to how modern surgical techniques are revolutionizing recovery times for hip and knee replacements.</p>
+                <a href="#" class="read-more">Read More <i class="ph ph-arrow-right"></i></a>
+              </div>
+            </article>
+            <article class="blog-card fade-up delay-300">
+              <img src="https://placehold.co/600x400/E2E8F0/1E293B?text=Blog+3" alt="Blog Post 3">
+              <div class="blog-content">
+                <span class="blog-date">May 10, 2024</span>
+                <h3>Signs You Might Need Spine Surgery</h3>
+                <p>Chronic back pain doesn't always require surgery. Here are the key indicators that it might be time to consult a specialist.</p>
+                <a href="#" class="read-more">Read More <i class="ph ph-arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-col brand-col fade-up delay-100">
+          <img src="/shinde%20logo.jpg" alt="Shinde Orthocare" class="header-logo" style="margin-bottom: 16px;">
+          <p class="clinic-desc">Premium orthopaedic and joint-care clinic in Indore, dedicated to providing advanced, patient-first treatments for a pain-free life.</p>
+          <div class="social-links">
+            <a href="#"><i class="ph ph-facebook-logo"></i></a>
+            <a href="#"><i class="ph ph-instagram-logo"></i></a>
+            <a href="#"><i class="ph ph-youtube-logo"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col links-col fade-up delay-200">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about-doctor">About Doctor</a></li>
+            <li><a href="#treatments">Treatments</a></li>
+            <li><a href="#patient-stories">Patient Stories</a></li>
+            <li><a href="#blogs">Blogs</a></li>
+            <li><a href="#appointment">Book Appointment</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col contact-col fade-up delay-300">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><i class="ph ph-map-pin"></i> <span>Indore, Madhya Pradesh<br>(Location details here)</span></li>
+            <li><i class="ph ph-phone"></i> <a href="tel:+919893290369">+91 98932 90369</a></li>
+            <li><i class="ph ph-clock"></i> <span>Mon - Sat: 10:00 AM - 8:00 PM<br>Sunday: Closed</span></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col map-col fade-up delay-400">
+          <h4>Find Us</h4>
+          <div class="map-placeholder">
+            <!-- Google Maps Embed Placeholder -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117763.55657388701!2d75.79380907001407!3d22.724072671501986!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fcad1b410ddb%3A0x96ec4da356240f4!2sIndore%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="150" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom container fade-up delay-500">
+        <p>&copy; 2024 Shinde Orthocare. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
